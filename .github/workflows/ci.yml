@@ -28,7 +28,9 @@ jobs:
 
   e2e:
     name: E2E Tests
-    runs-on: ubuntu-latest
+    # Playwright's browsers don't support Ubuntu 26.04 (ubuntu-latest) yet;
+    # go back to ubuntu-latest once they do.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
